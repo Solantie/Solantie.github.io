@@ -35,8 +35,8 @@ export const projects = [
     visible: true,
     id: 'indie-game', category: 'game', year: '—', status: 'planned',
     image: null, url: 'https://monkeydays.netlify.app/', tags: ['Indie', 'Game'],
-    title: {en: 'Indie Game — To Be Added', de: 'Indie-Game — Folgt', cn: '独立游戏 · 猴时候'},
-    description: {en: "Don't want to be a human any more? Let's live as a monkey! A text adventure game rich of options and suprising endings.", de: 'Platz für zukünftige Spielprototypen und Experimente.', cn: '不想做人了？一起做猴吧！猴子很聪明，知道再进化就要上班了。自由选择做峨眉山的猴子，还是回归原始森林，抑或……继续做人？'},
+    title: {en: 'Indie Game — Monkey Days', de: 'Indie-Game — Monkey Days', cn: '独立游戏 · 猴时候'},
+    description: {en: "Tired of the life as a human? Let's live the life of a monkey! A text adventure game rich of options and suprising endings.", de: 'Nicht mehr als Menschen leben wollte? Erlebe das Affenleben!', cn: '不想做人了？一起做猴吧！猴子很聪明，知道再进化就要上班了。自由选择做峨眉山的猴子，还是回归原始森林，抑或……继续做人？'},
   },
   {
     visible: false,
